@@ -1,0 +1,17 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>home.png</file>
+    <file>save-money.png</file>
+    <file>room.png</file>
+    <file>motorbike.png</file>
+    <file>graduated (1).png</file>
+    <file>logoptit.png</file>
+    <file>salary.png</file>
+    <file>client.png</file>
+    <file>barrier.png</file>
+    <file>cleaning.png</file>
+    <file>graduated.png</file>
+    <file>account.png</file>
+    <file>anhtrang.jpg</file>
+  </qresource>
+</RCC>
